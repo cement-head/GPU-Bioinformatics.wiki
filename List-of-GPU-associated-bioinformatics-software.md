@@ -1,4 +1,4 @@
-Welcome to the GPU-Bioinformatics wiki!
+# Papers are listed by date of Publication; most recent first.
 
 Santander-Jiménez, S., Vega-Rodríguez, M.A., Vicente-Viola, J., and Sousa, L. (2019). Comparative assessment of GPGPU technologies to accelerate objective functions: A case study on parsimony. _J. Parallel Distrib. Comput._ 126, 67–81. URL: https://www.sciencedirect.com/science/article/abs/pii/S0743731518304350?via%3Dihub 
 
