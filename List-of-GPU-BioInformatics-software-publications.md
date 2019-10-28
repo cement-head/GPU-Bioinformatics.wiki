@@ -10,7 +10,7 @@ Tristão Ramos, R.J., de Azevedo Martins, A.C., da Silva Delgado, G., Ionescu, C
 
 Manconi, A., Moscatelli, M., Gnocchi, M., Armano, G., and Milanesi, L. (2016). A GPU-based high performance computing infrastructure for specialized NGS analyses. PeerJ Prepr. 4–6. URL: https://peerj.com/preprints/2175/
 
-Suzuki, S., Kakuta, M., Ishida, T., and Akiyama, Y. (2016). GPU-Acceleration of Sequence Homology Searches with Database Subsequence Clustering. _PLoS One_ 11, e0157338–e0157338. URL: 
+Suzuki, S., Kakuta, M., Ishida, T., and Akiyama, Y. (2016). GPU-Acceleration of Sequence Homology Searches with Database Subsequence Clustering. _PLoS One_ 11, e0157338–e0157338. URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157338
 
 Saint-Léger, A., Bello, C., Dans, P.D., Torres, A.G., Novoa, E.M., Camacho, N., Orozco, M., Kondrashov, F.A., and Ribas de Pouplana, L. (2016). Saturation of recognition elements blocks evolution of new tRNA identities. Sci. Adv. 2, e1501860.
 
