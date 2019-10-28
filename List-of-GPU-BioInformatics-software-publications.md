@@ -2,13 +2,15 @@
 
 Santander-Jiménez, S., Vega-Rodríguez, M.A., Vicente-Viola, J., and Sousa, L. (2019). Comparative assessment of GPGPU technologies to accelerate objective functions: A case study on parsimony. _J. Parallel Distrib. Comput._ 126, 67–81. URL: https://www.sciencedirect.com/science/article/abs/pii/S0743731518304350?via%3Dihub 
 
-Swiercz, A., Frohmberg, W., Kierzynka, M., Wojciechowski, P., Zurkowski, P., Badura, J., Laskowski, A., Kasprzak, M., and Blazewicz, J. (2018). GRASShopPER—An algorithm for de novo assembly based on GPU alignments. _PLoS One_ 13, e0202355.
+Swiercz, A., Frohmberg, W., Kierzynka, M., Wojciechowski, P., Zurkowski, P., Badura, J., Laskowski, A., Kasprzak, M., and Blazewicz, J. (2018). GRASShopPER—An algorithm for de novo assembly based on GPU alignments. _PLoS One_ 13, e0202355. URL: https://www.sciencedirect.com/science/article/abs/pii/S0743731518304350?via%3Dihub
 
-Kobus, R., Hundt, C., Müller, A., and Schmidt, B. (2017). Accelerating metagenomic read classification on CUDA-enabled GPUs. BMC Bioinformatics 18, 11.
+Kobus, R., Hundt, C., Müller, A., and Schmidt, B. (2017). Accelerating metagenomic read classification on CUDA-enabled GPUs. _BMC Bioinformatics_ 18, 11. URL: https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-1434-6
 
-Tristão Ramos, R.J., de Azevedo Martins, A.C., da Silva Delgado, G., Ionescu, C.-M., Ürményi, T.P., Silva, R., and Koča, J. (2017). CrocoBLAST: Running BLAST efficiently in the age of next-generation sequencing. Bioinformatics 33, 3648–3651.
+Tristão Ramos, R.J., de Azevedo Martins, A.C., da Silva Delgado, G., Ionescu, C.-M., Ürményi, T.P., Silva, R., and Koča, J. (2017). CrocoBLAST: Running BLAST efficiently in the age of next-generation sequencing. _Bioinformatics_ 33, 3648–3651. URL: https://doi.org/10.1093/bioinformatics/btx465
 
-Manconi, A., Moscatelli, M., Gnocchi, M., Armano, G., and Milanesi, L. (2016). A GPU-based high performance computing infrastructure for specialized NGS analyses. PeerJ Prepr. 4–6.Suzuki, S., Kakuta, M., Ishida, T., and Akiyama, Y. (2016). GPU-Acceleration of Sequence Homology Searches with Database Subsequence Clustering. PLoS One 11, e0157338–e0157338.
+Manconi, A., Moscatelli, M., Gnocchi, M., Armano, G., and Milanesi, L. (2016). A GPU-based high performance computing infrastructure for specialized NGS analyses. PeerJ Prepr. 4–6. URL: https://peerj.com/preprints/2175/
+
+Suzuki, S., Kakuta, M., Ishida, T., and Akiyama, Y. (2016). GPU-Acceleration of Sequence Homology Searches with Database Subsequence Clustering. _PLoS One_ 11, e0157338–e0157338. URL: 
 
 Saint-Léger, A., Bello, C., Dans, P.D., Torres, A.G., Novoa, E.M., Camacho, N., Orozco, M., Kondrashov, F.A., and Ribas de Pouplana, L. (2016). Saturation of recognition elements blocks evolution of new tRNA identities. Sci. Adv. 2, e1501860.
 
