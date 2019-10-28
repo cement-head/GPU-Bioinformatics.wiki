@@ -1,8 +1,8 @@
 Welcome to the GPU-Bioinformatics wiki!
 
-Santander-Jiménez, S., Vega-Rodríguez, M.A., Vicente-Viola, J., and Sousa, L. (2019). Comparative assessment of GPGPU technologies to accelerate objective functions: A case study on parsimony. J. Parallel Distrib. Comput. 126, 67–81.
+Santander-Jiménez, S., Vega-Rodríguez, M.A., Vicente-Viola, J., and Sousa, L. (2019). Comparative assessment of GPGPU technologies to accelerate objective functions: A case study on parsimony. _J. Parallel Distrib. Comput._ 126, 67–81. URL: https://www.sciencedirect.com/science/article/abs/pii/S0743731518304350?via%3Dihub 
 
-Swiercz, A., Frohmberg, W., Kierzynka, M., Wojciechowski, P., Zurkowski, P., Badura, J., Laskowski, A., Kasprzak, M., and Blazewicz, J. (2018). GRASShopPER—An algorithm for de novo assembly based on GPU alignments. PLoS One 13, e0202355.
+Swiercz, A., Frohmberg, W., Kierzynka, M., Wojciechowski, P., Zurkowski, P., Badura, J., Laskowski, A., Kasprzak, M., and Blazewicz, J. (2018). GRASShopPER—An algorithm for de novo assembly based on GPU alignments. _PLoS One_ 13, e0202355.
 
 Kobus, R., Hundt, C., Müller, A., and Schmidt, B. (2017). Accelerating metagenomic read classification on CUDA-enabled GPUs. BMC Bioinformatics 18, 11.
 
@@ -21,14 +21,25 @@ O’Driscoll, A., Belogrudov, V., Carroll, J., Kropp, K., Walsh, P., Ghazal, P.,
 Zhao, K., and Chu, X. (2014). G-BLASTN: accelerating nucleotide alignment by graphics processors. Bioinformatics 30, 1384–1391.Heo, Y., Wu, X., Chen, D., Ma, J., and Hwu, W. (2014). BLESS: Bloom filter-based error correction solution for high-throughput sequencing reads. Bioinformatics 30, 1354–1362.
 
 Wang, H., Rahnamayan, S., and Wu, Z. (2013). Parallel differential evolution with self-adapting control parameters and generalized opposition-based learning for solving high-dimensional optimization problems. J. Parallel Distrib. Comput. 73, 62–73.
+
 Brodtkorb, A.R., Hagen, T.R., and Sætra, M.L. (2013). Graphics processing unit (GPU) programming strategies and trends in GPU computing. J. Parallel Distrib. Comput. 73, 4–13.
+
 Augusto, D.A., and Barbosa, H.J.C. (2013). Accelerated parallel genetic programming tree evaluation with OpenCL. J. Parallel Distrib. Comput. 73, 86–100.
+
 Blazewicz, J., Frohmberg, W., Kierzynka, M., and Wojciechowski, P. (2013). G-MSA - A GPU-based, fast and accurate algorithm for multiple sequence alignment. J. Parallel Distrib. Comput. 73, 32–41.
+
 Pinel, F., Dorronsoro, B., and Bouvry, P. (2013). Solving very large instances of the scheduling of independent tasks problem on the GPU. J. Parallel Distrib. Comput. 73, 101–110.
+
 Talbi, E.-G., and Hasle, G. (2013). Metaheuristics on GPUs. J. Parallel Distrib. Comput. 73, 1–3.
+
 Goyal, K., Dong, M., Worth, B., Bali, L., and Bali, S. (2013). Empirical Model for Total Internal Reflection from Highly Turbid Media. Opt. Lett. 1–4.
+
 Suzuki, S., Ishida, T., Kurokawa, K., and Akiyama, Y. (2012). GHOSTM: A GPU-Accelerated Homology Search Tool for Metagenomics. PLoS One 7, e36060.
+
 Vouzis, P.D., and Sahinidis, N. V. (2011). GPU-BLAST: Using graphics processors to accelerate protein sequence alignment. Bioinformatics 27, 182–188.
+
 Ling, C., and Benkrid, K. (2010). Design and implementation of a CUDA-compatible GPU-based core for gapped BLAST algorithm. Procedia Comput. Sci. 1, 495–504.
+
 E Darling, A., Carey, L., and Feng, W. (2003). The Design, Implementation, and Evaluation of mpiBLAST.
+
 Altschul, S.F., Gish, W., Miller, W., Myers, E.W., and Lipman, D.J. (1990). Basic local alignment search tool. J. Mol. Biol. 215, 403–410.
