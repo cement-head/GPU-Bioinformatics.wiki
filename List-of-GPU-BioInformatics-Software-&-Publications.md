@@ -10,8 +10,6 @@ Manconi, A., Moscatelli, M., Gnocchi, M., Armano, G., and Milanesi, L. (2016). A
 
 Suzuki, S., Kakuta, M., Ishida, T., and Akiyama, Y. (2016). GPU-Acceleration of Sequence Homology Searches with Database Subsequence Clustering. _PLoS One_ 11, e0157338–e0157338. URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157338
 
-Saint-Léger, A., Bello, C., Dans, P.D., Torres, A.G., Novoa, E.M., Camacho, N., Orozco, M., Kondrashov, F.A., and Ribas de Pouplana, L. (2016). Saturation of recognition elements blocks evolution of new tRNA identities. _Sci. Adv._ 2, e1501860. URL: http://advances.sciencemag.org/lookup/doi/10.1126/sciadv.1501860 
-
 Nobile, M.S., Cazzaniga, P., Tangherloni, A., and Besozzi, D. (2016). Graphics processing units in bioinformatics, computational biology and systems biology. _Brief. Bioinform._ 18, bbw058. URL: https://academic.oup.com/bib/article/18/5/870/2562773
 
 Wilton, R., Budavari, T., Langmead, B., Wheelan, S.J., Salzberg, S.L., and Szalay, A.S. (2015). Arioc: high-throughput read alignment with GPU-accelerated exploration of the seed-and-extend search space. _PeerJ_ 3, e808. URL: https://peerj.com/articles/808
