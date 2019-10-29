@@ -37,7 +37,3 @@ Suzuki, S., Ishida, T., Kurokawa, K., and Akiyama, Y. (2012). GHOSTM: A GPU-Acce
 Vouzis, P.D., and Sahinidis, N. V. (2011). GPU-BLAST: Using graphics processors to accelerate protein sequence alignment. _Bioinformatics_ 27, 182–188. URL: https://academic.oup.com/bioinformatics/article/27/2/182/285951
 
 Ling, C., and Benkrid, K. (2010). Design and implementation of a CUDA-compatible GPU-based core for gapped BLAST algorithm. _Procedia Comput. Sci._ 1, 495–504. URL: https://www.sciencedirect.com/science/article/pii/S1877050910000542
-
-E Darling, A., Carey, L., and Feng, W. (2003). The Design, Implementation, and Evaluation of mpiBLAST. URL: https://citeseer.ist.psu.edu/viewdoc/summary?doi=10.1.1.5.3974
-
-Altschul, S.F., Gish, W., Miller, W., Myers, E.W., and Lipman, D.J. (1990). Basic local alignment search tool. _J. Mol. Biol._ 215, 403–410. URL: https://www.sciencedirect.com/science/article/pii/S0022283605803602
