@@ -6,8 +6,6 @@ Swiercz, A., Frohmberg, W., Kierzynka, M., Wojciechowski, P., Zurkowski, P., Bad
 
 Kobus, R., Hundt, C., Müller, A., and Schmidt, B. (2017). Accelerating metagenomic read classification on CUDA-enabled GPUs. _BMC Bioinformatics_ 18, 11. URL: https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-1434-6
 
-Tristão Ramos, R.J., de Azevedo Martins, A.C., da Silva Delgado, G., Ionescu, C.-M., Ürményi, T.P., Silva, R., and Koča, J. (2017). CrocoBLAST: Running BLAST efficiently in the age of next-generation sequencing. _Bioinformatics_ 33, 3648–3651. URL: https://doi.org/10.1093/bioinformatics/btx465
-
 Manconi, A., Moscatelli, M., Gnocchi, M., Armano, G., and Milanesi, L. (2016). A GPU-based high performance computing infrastructure for specialized NGS analyses. _PeerJ Prepr_. 4–6. URL: https://peerj.com/preprints/2175/
 
 Suzuki, S., Kakuta, M., Ishida, T., and Akiyama, Y. (2016). GPU-Acceleration of Sequence Homology Searches with Database Subsequence Clustering. _PLoS One_ 11, e0157338–e0157338. URL: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157338
