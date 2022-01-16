@@ -1,4 +1,4 @@
-1. Brunn, M., Himthani, N., Biros, G., Mehl, M. & Mang, A. Fast GPU 3D diffeomorphic image registration. J. Parallel Distrib. Comput. 149, 149–162 (2021).
+1. Brunn, M., Himthani, N., Biros, G., Mehl, M. & Mang, A. Fast GPU 3D diffeomorphic image registration. J. Parallel Distrib. Comput. 149, 149–162 (2021). URL: [https://peerj.com/articles/808](https://peerj.com/articles/808) 
 1. Zhu, M., Kang, K. & Ning, K. Meta-Prism: Ultra-fast and highly accurate microbial community structure search utilizing dual indexing and parallel computation. Brief. Bioinform. (2020) doi:10.1093/bib/bbaa009.
 1. Payne, A. et al. Readfish enables targeted nanopore sequencing of gigabase-sized genomes. Nat. Biotechnol. (2020) doi:10.1038/s41587-020-00746-x.
 1. Feldbauer, R. et al. DeepNOG: Fast and accurate protein orthologous group assignment. Bioinformatics (2020) doi:10.1093/bioinformatics/btaa1051.
