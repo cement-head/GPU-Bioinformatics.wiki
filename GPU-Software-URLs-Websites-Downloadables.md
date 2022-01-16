@@ -1,4 +1,4 @@
-**A non-comprehensive list of websites that have GPU enabled tools for bioinformatics:**
+**A non-comprehensive list of websites that have GPU enabled tools/programmes for bioinformatics:**
 
 ***
 
