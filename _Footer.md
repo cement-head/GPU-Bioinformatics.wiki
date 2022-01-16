@@ -1,15 +1,15 @@
 1. Brunn, M., Himthani, N., Biros, G., Mehl, M. & Mang, A. Fast GPU 3D diffeomorphic image registration. J. Parallel Distrib. Comput. 149, 149–162 (2021). URL: [https://peerj.com/articles/808](https://peerj.com/articles/808) 
-1. Zhu, M., Kang, K. & Ning, K. Meta-Prism: Ultra-fast and highly accurate microbial community structure search utilizing dual indexing and parallel computation. Brief. Bioinform. (2020) doi:10.1093/bib/bbaa009.
-1. Payne, A. et al. Readfish enables targeted nanopore sequencing of gigabase-sized genomes. Nat. Biotechnol. (2020) doi:10.1038/s41587-020-00746-x.
-1. Feldbauer, R. et al. DeepNOG: Fast and accurate protein orthologous group assignment. Bioinformatics (2020) doi:10.1093/bioinformatics/btaa1051.
-1. Cavicchioli, R., Hu, J. C., Loli Piccolomini, E., Morotti, E. & Zanni, L. GPU acceleration of a model-based iterative method for Digital Breast Tomosynthesis. Sci. Rep. 10, 43 (2020).
-1. Roels, J. et al. An interactive ImageJ plugin for semi-automated image denoising in electron microscopy. Nat. Commun. 11, 771 (2020).
-1. Ahmed, N. et al. GASAL2: a GPU accelerated sequence alignment library for high-throughput NGS data. BMC Bioinformatics 20, 520 (2019).
-1. Ayres, D. L. et al. BEAGLE 3: Improved Performance, Scaling, and Usability for a High-Performance Computing Library for Statistical Phylogenetics. Syst. Biol. 68, 1052–1061 (2019).
-1. Haase, R. et al. CLIJ: GPU-accelerated image processing for everyone. Nat. Methods (2019) doi:10.1038/s41592-019-0650-1.
-1. Bouckaert, R. et al. BEAST 2.5: An advanced software platform for Bayesian evolutionary analysis. PLOS Comput. Biol. 15, e1006650 (2019).
-1. Jia, B. et al. GLAPD: Whole Genome Based LAMP Primer Design for a Set of Target Genomes. Front. Microbiol. 10, 2860 (2019).
-1. Santander-Jiménez, S., Vega-Rodríguez, M. A., Vicente-Viola, J. & Sousa, L. Comparative assessment of GPGPU technologies to accelerate objective functions: A case study on parsimony. J. Parallel Distrib. Comput. 126, 67–81 (2019).
+1. Zhu, M., Kang, K. & Ning, K. Meta-Prism: Ultra-fast and highly accurate microbial community structure search utilizing dual indexing and parallel computation. Brief. Bioinform. (2020) doi:10.1093/bib/bbaa009. URL: [https://doi.org/10.1093/bib/bbaa009](https://doi.org/10.1093/bib/bbaa009)
+1. Payne, A. et al. Readfish enables targeted nanopore sequencing of gigabase-sized genomes. Nat. Biotechnol. (2020) URL: [http://dx.doi.org/10.1038/s41587-020-00746-x](http://dx.doi.org/10.1038/s41587-020-00746-x).
+1. Feldbauer, R. et al. DeepNOG: Fast and accurate protein orthologous group assignment. Bioinformatics (2020) doi:10.1093/bioinformatics/btaa1051. URL: [https://doi.org/10.1093/bioinformatics/btaa1051](https://doi.org/10.1093/bioinformatics/btaa1051)
+1. Cavicchioli, R., Hu, J. C., Loli Piccolomini, E., Morotti, E. & Zanni, L. GPU acceleration of a model-based iterative method for Digital Breast Tomosynthesis. Sci. Rep. 10, 43 (2020). URL: [https://doi.org/10.1038/s41598-019-56920-y](https://doi.org/10.1038/s41598-019-56920-y)
+1. Roels, J. et al. An interactive ImageJ plugin for semi-automated image denoising in electron microscopy. Nat. Commun. 11, 771 (2020). URL: [https://doi.org/10.1038/s41467-020-14529-0](https://doi.org/10.1038/s41467-020-14529-0)
+1. Ahmed, N. et al. GASAL2: a GPU accelerated sequence alignment library for high-throughput NGS data. BMC Bioinformatics 20, 520 (2019). URL: [https://doi.org/10.1186/s12859-019-3086-9](https://doi.org/10.1186/s12859-019-3086-9)
+1. Ayres, D. L. et al. BEAGLE 3: Improved Performance, Scaling, and Usability for a High-Performance Computing Library for Statistical Phylogenetics. Syst. Biol. 68, 1052–1061 (2019). URL: [https://doi.org/10.1093/sysbio/syz020](https://doi.org/10.1093/sysbio/syz020)
+1. Haase, R. et al. CLIJ: GPU-accelerated image processing for everyone. Nat. Methods (2019) doi:10.1038/s41592-019-0650-1. URL: [https://doi.org/10.1038/s41592-019-0650-1](https://doi.org/10.1038/s41592-019-0650-1)
+1. Bouckaert, R. et al. BEAST 2.5: An advanced software platform for Bayesian evolutionary analysis. PLOS Comput. Biol. 15, e1006650 (2019). URL: [https://doi.org/10.1371/journal.pcbi.1006650](https://doi.org/10.1371/journal.pcbi.1006650)
+1. Jia, B. et al. GLAPD: Whole Genome Based LAMP Primer Design for a Set of Target Genomes. Front. Microbiol. 10, 2860 (2019). URL: [https://www.frontiersin.org/article/10.3389/fmicb.2019.02860](https://www.frontiersin.org/article/10.3389/fmicb.2019.02860)
+1. Santander-Jiménez, S., Vega-Rodríguez, M. A., Vicente-Viola, J. & Sousa, L. Comparative assessment of GPGPU technologies to accelerate objective functions: A case study on parsimony. J. Parallel Distrib. Comput. 126, 67–81 (2019). URL: 
 1. Czech, E., Aksoy, B. A., Aksoy, P. & Hammerbacher, J. Cytokit: a single-cell analysis toolkit for high dimensional fluorescent microscopy imaging. BMC Bioinformatics 20, 448 (2019).
 1. Fang, C.-H., Theera-Ampornpunt, N., Roth, M. A., Grama, A. & Chaterji, S. AIKYATAN: mapping distal regulatory elements using convolutional learning on GPU. BMC Bioinformatics 20, 488 (2019).
 1. Swiercz, A. et al. GRASShopPER—An algorithm for de novo assembly based on GPU alignments. PLoS One 13, e0202355 (2018).
